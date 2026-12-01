@@ -1,4 +1,4 @@
-# Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis" https://doi.org/10.64898/2026.11.23.767962 
+# Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis" 
 Code accompanying the publication:
 > Ebeling J., Matuszyńska A. (2026). *Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis.* bioRxiv. https://doi.org/10.64898/2026.11.23.767962 
 
